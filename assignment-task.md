@@ -9,5 +9,4 @@ Training data chosen:
 BabyLM_2025 from https://osf.io/ryjfm/ (folder "text_data")
 
 Minimal pair dataset chosen:
-https://github.com/phueb/Zorro/blob/master/sentences/babyberta/agreement_determiner_noun-across_1_adjective.txt
-
+https://github.com/phueb/Zorro/tree/master/sentences/babyberta
