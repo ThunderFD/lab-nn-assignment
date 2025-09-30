@@ -1,3 +1,12 @@
+# General information
+This is a assignment for a class given by bbunzeck.
+code has been adapted from code files provided inside the class.
+`text_data/` training data from BabyLM_2025 from https://osf.io/ryjfm/
+`zorro-sentences/` Minimal pair dataset chosen:
+https://github.com/phueb/Zorro/tree/master/sentences/babyberta
+
+unzip `models.zip` to restore the trained models with all checkpoints.
+
 # assignment task:
 - Train two different BabyLMs. The "difference" is up to you -- train them on different kinds of data, different amounts of data, smaller vs. larger models, you name it. They can be extremely small, only trained on 2MB of text, there are no lower boundaries to what you should do (so it should work even with very low resources). You can use the Llama from scratch script I've uploaded.
 - Evaluate these two BabyLMs on a minimal pair dataset of your choice -- possible datasets are also in the Moodle course. Your comparison should contain at least 1000 sentences (you do not have to evaluate on all of BLiMP, of course). Make sure that the dataset is appropriate for the language you are modeling.
@@ -5,7 +14,7 @@
 - Hand in the report (PDF!) and your models (e.g. via GitHub, HuggingFace).
 
 
-# Assignment Project
+# Assignment Project Overview
 
 Trained 2 Llama models with different size, one small one "bigger"
 config differences:
@@ -66,7 +75,7 @@ https://github.com/phueb/Zorro/tree/master/sentences/babyberta
 
 
 
-# Results
+# Results Notes
 
 ## Small Model
 model num parameters = 4,753,024
